@@ -2672,7 +2672,7 @@ def build():
         '<main id="main">', main, '</main>',
         '<footer class="site"><div class="wrap"><p><b>Sources.</b> %s, %s, %s (the final run&#39;s report), %s (its raw data), %s (round one&#39;s data, review and results), %s, the git history of <code>crack</code>.</p>'
         '<p>onCrack is a fork of <a href="%s">the F# port</a> of Basecamp&#39;s ONCE Campfire. Campfire, the Rust port, its parity harness and vectors are &copy; <span data-lit="name">37signals</span>, LLC, MIT. '
-        'Generated from the results by <code>site/build.py</code>, which refuses to show a number it cannot source.</p></div></footer>'
+        'Generated from the results by <code>site/build.py</code>, which refuses to show a number it cannot source.</p><p><a href="https://ckluis.github.io/experiments/">&larr; More experiments</a> &middot; <a href="https://ckluis.github.io/experiments/rewrites/">Compare the rewrites</a></p></div></footer>'
         % (flink('plans/oncrack.md'), flink('AGENTS.md'), flink(R5REPORT), flink(R5F + '/', R5F + '/'), flink(R1 + '/', R1 + '/'), flink('bench/results/oncrack-log.jsonl'), e(META['port_page'])),
         '<div class="panels">%s</div>' % ''.join(panels),
     ])
